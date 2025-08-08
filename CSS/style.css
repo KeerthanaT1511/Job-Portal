@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-brand{
+  font-size: 1.5rem;
+  color: rgb(219, 170, 46);
+}
+.navbar-brand:hover{
+  color: rgb(194, 81, 81);
+}
+.nav-item {
+
+  margin-top: 20px;
+  font-size: 1.3rem;
+}
+
+.btn-primary,
+.btn-danger {
+  margin-top: 20px;
+  font-size: 1.3rem
+}
+
+.navbar .nav-link {
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+/* === Hero Section Background Fix === */
+.hero-section {
+  background-image: url('career-employment-occupation-recruitment-work-concept.jpg');
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+  padding-top: 100px;
+  display: flex;
+  align-items: center;
+}
+
+/* === Navbar Animations === */
+.animated-navbar {
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.navbar.scrolled {
+  background-color: rgba(0, 0, 0, 0.85) !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-link {
+  position: relative;
+  color: rgb(219, 170, 46) !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: rgb(226, 63, 63);
+  transition: 0.4s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* === Text Fade-in Animation === */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 1.5s ease forwards;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Optional Text Styling === */
+.offer-text {
+  font-size: 1.2rem;
+  color: #181717;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000;
+}
+
+
+.centered {
+  width: 100%;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 15px;
+}
+
+#jobCounter {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.job-categories {
+  background: #f9f9f9;
+}
+
+.category-card {
+  background: #fff;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.category-card i {
+  color: #007bff;
+}
+
+.footer a:hover {
+  color: #fff !important;
+}

@@ -1,0 +1,110 @@
+[
+    {
+        "title": "Software Developer",
+        "category": "IT & Management",
+        "type": "Full Time",
+        "salary": 50000,
+        "location": "Chennai",
+        "description":"Software Developer designs, develops, and maintains software applications, working throughout the software development lifecycle (SDLC). This includes writing clean, efficient code, collaborating with teams, debugging, testing, and ensuring software quality. They also participate in the full SDLC, from design to deployment, and stay updated on industry trends",
+        "company": "TechNova Solutions"
+    },
+    {
+        "title": "Graphic Designer",
+        "category": "Design",
+        "type": "Part Time",
+        "salary": 25000,
+        "location": "Mumbai",
+        "description":"At CreativeCore, we see graphic design as visual storytelling that engages, informs, and inspires. We're looking for a talented graphic designer who can take concepts and ideas and create visual representations, in both print and electronic media. The ideal candidate will have expert knowledge of current design software and be skilled in every step of the design process, from concept to final deliverable. Collaborating with multiple teams across the company, the graphic designer should be able to take written or spoken ideas and convert them into a design that connects. The successful candidate will have a thorough understanding of branding and marketing, and be able to find the right style and layout for every project.",
+        "company": "CreativeCore"
+    },
+    {
+        "title": "Financial Analyst",
+        "category": "Finance",
+        "type": "Full Time",
+        "salary": 60000,
+        "location": "Bangalore",
+        "description":"A Financial Analyst's core responsibility is to analyze financial data, create reports, and provide insights to guide business decisions. They assess financial performance, predict future trends, and support budgeting and forecasting. This involves understanding financial statements, economic trends, and company performance to make recommendations on investments, budgeting, and strategic planning. ",
+        "company": "FinEdge Analytics"
+    },
+    {
+        "title": "Intern Software Engineer",
+        "category": "Engineer",
+        "type": "Internship",
+        "salary": 10000,
+        "location": "Chennai",
+        "description":"An Intern Software Engineer's role focuses on assisting in the development, testing, and maintenance of software applications, often under the guidance of experienced engineers. Responsibilities include writing and debugging code, participating in code reviews, and collaborating with cross-functional teams. They may also be involved in technical documentation and staying updated on industry trends.",
+        "company": "Innovatech Labs"
+    },
+    {
+        "title": "Nurse Practitioner",
+        "category": "Healthcare",
+        "type": "Full Time",
+        "salary": 40000,
+        "location": "Mumbai",
+        "description":"A nurse practitioner (NP) is an advanced practice registered nurse who provides a wide range of healthcare services, including diagnosing and treating illnesses, prescribing medications, and managing patient care. They often work independently or as part of a healthcare team, focusing on both acute and chronic conditions. NPs also play a crucial role in health promotion and disease prevention. ",
+        "company": "HealthFirst Hospital"
+    },
+    {
+        "title": "Project Manager",
+        "category": "Management",
+        "type": "Full Time",
+        "salary": 70000,
+        "location": "Bangalore",
+        "description":"A Project Manager is responsible for the overall planning, execution, and successful completion of a project. They ensure projects are delivered on time, within budget, and to the required quality standards. This involves defining project scope, managing resources, leading the team, monitoring progress, and mitigating risks. They act as the central point of communication between stakeholders and the project team. ",
+        "company": "MacroView Projects"
+    },
+    {
+        "title": "UI/UX Designer",
+        "category": "IT & Management",
+        "type": "Part Time",
+        "salary": 12000,
+        "location": "Chennai",
+        "description":"At TechNova Solutions, we see UI/UX designer as visual storytelling that engages, informs, and inspires. We're looking for a talented graphic designer who can take concepts and ideas and create visual representations, in both print and electronic media. The ideal candidate will have expert knowledge of current design software and be skilled in every step of the design process, from concept to final deliverable. Collaborating with multiple teams across the company, the graphic designer should be able to take written or spoken ideas and convert them into a design that connects. The successful candidate will have a thorough understanding of branding and marketing, and be able to find the right style and layout for every project.",
+        "company": "TechNova Solutions"
+    },
+    {
+        "title": "AutoCAD Designer",
+        "category": "Design",
+        "type": "Full Time",
+        "salary": 25000,
+        "location": "Mumbai",
+        "description":"At CreativeCore, we see cad design as visual storytelling that engages, informs, and inspires. We're looking for a talented graphic designer who can take concepts and ideas and create visual representations, in both print and electronic media. The ideal candidate will have expert knowledge of current design software and be skilled in every step of the design process, from concept to final deliverable. Collaborating with multiple teams across the company, the graphic designer should be able to take written or spoken ideas and convert them into a design that connects. The successful candidate will have a thorough understanding of branding and marketing, and be able to find the right style and layout for every project.",
+        "company": "CreativeCore"
+    },
+    {
+        "title": "Accounts & Finance Executive",
+        "category": "Finance",
+        "type": "Full Time",
+        "salary": 20000,
+        "location": "Chennai",
+        "description":"A Finance Executive core responsibility is to analyze financial data, create reports, and provide insights to guide business decisions. They assess financial performance, predict future trends, and support budgeting and forecasting. This involves understanding financial statements, economic trends, and company performance to make recommendations on investments, budgeting, and strategic planning. ",
+        "company": "FinEdge Analytics"
+    },
+    {
+        "title": "Intern Testing Engineer",
+        "category": "Engineer",
+        "type": "Internship",
+        "salary": 10000,
+        "location": "Chennai",
+        "description":"An Intern Testing Engineer's role typically involves assisting in the quality assurance process of software or hardware products. This includes tasks like executing test cases, reporting bugs, and contributing to the development of test plans and documentation. They work under the guidance of senior engineers to ensure products meet quality standards and specifications. ",
+        "company": "Innovatech Labs"
+    },
+    {
+        "title": "Lead Surgery Coder",
+        "category": "Healthcare",
+        "type": "Full Time",
+        "salary": 60000,
+        "location": "Bangalore",
+        "description":"A Lead Surgery Coder oversees a team of medical coders, ensuring accurate and timely coding of surgical procedures for billing and record-keeping purposes. They lead, train, and mentor coding staff, conduct quality audits, and ensure compliance with coding guidelines and regulations. ",
+        "company": "HealthFirst Hospital"
+    },
+    {
+        "title": "Deputy Manager",
+        "category": "Management",
+        "type": "Full Time",
+        "salary": 50000,
+        "location": "Chennai",
+        "description":"A Deputy Manager assists a manager in daily operations, contributing to strategic planning, team leadership, and decision-making. They oversee projects, coordinate teams, and ensure smooth workflow, often taking on tasks from the manager's workload. Their role requires strong communication, leadership, and analytical skills, along with the ability to manage budgets and resolve conflicts. ",
+        "company": "MacroView Projects"
+    }
+]

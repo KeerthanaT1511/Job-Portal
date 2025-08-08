@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post a Job</title>
+    <style>
+        /* General container styling */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f0f4ff, #e0e7ff);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        h2 {
+            text-align: right;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        /* Form Styling */
+        #postJobForm {
+            background: #fff;
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Input & Select Styling */
+        #postJobForm input,
+        #postJobForm select {
+            padding: 12px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        #postJobForm input:focus,
+        #postJobForm select:focus {
+            border-color: #4f46e5;
+            box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+        }
+
+        /* Button Styling */
+        #postJobForm button {
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            background: #4f46e5;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        #postJobForm button:hover {
+            background: #4338ca;
+            transform: translateY(-2px);
+        }
+
+        /* Responsive */
+        @media (max-width: 400px) {
+            #postJobForm {
+                width: 90%;
+                padding: 20px;
+            }
+        }
+
+
+       
+       
+    </style>
+</head>
+
+<body>
+    <h2>Post a New Job</h2>
+    <form id="postJobForm">
+        <input type="text" id="title" placeholder="Job Title" required />
+        <input type="text" id="company" placeholder="Company Name" required />
+        <select id="type">
+            <option value="Full Time">Full Time</option>
+            <option value="Part Time">Part Time</option>
+            <option value="Internship">Internship</option>
+        </select>
+        <input type="number" id="salary" placeholder="Salary in ₹" required />
+        <input type="text" id="location" placeholder="Location" required />
+        <input type="text" id="category" placeholder="Category" required />
+        <button type="submit">Post Job</button>
+    </form>
+
+    <script>
+        document.getElementById("postJobForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const newJob = {
+                title: document.getElementById("title").value,
+                company: document.getElementById("company").value,
+                type: document.getElementById("type").value,
+                salary: parseInt(document.getElementById("salary").value),
+                location: document.getElementById("location").value,
+                category: document.getElementById("category").value,
+            };
+
+            const postedJobs = JSON.parse(localStorage.getItem("postedJobs")) || [];
+            postedJobs.push(newJob);
+            localStorage.setItem("postedJobs", JSON.stringify(postedJobs));
+
+            alert("Job posted successfully!");
+            window.location.href = "jobsearch.html"; // redirect to job list
+        });
+    </script>
+
+    </script>
+</body>
+
+</html>

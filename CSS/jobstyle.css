@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('career-employment-occupation-recruitment-work-concept.jpg');
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;background-color: #fbb017;
+    margin: 0;
+    padding: 20px;
+  }
+  h1{
+    color:#fbb017
+  }
+  select{
+    height:30px;
+    width:200px;
+    border-radius: 5px;
+    background-color:rgb(121, 196, 196);
+    font-size: 1rem;
+  }
+  option:hover{
+    background-color: #333;
+  }
+  #jobList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    color: rgb(228, 97, 97);
+  }
+  
+  .job-card {
+    background: antiquewhite;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .job-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .job-card h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .job-card .save-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .job-card .save-btn:hover {
+    background-color: #0056b3;
+  }
+  .job-card .view-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .job-card .view-btn:hover {
+    background-color: #0056b3;
+  } 
+  

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Job Portal Filter</title>
+  <link rel="stylesheet" href="CSS/jobstyle.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Seek Your Job based on Category</h1>
+
+    <select id="jobType">
+      <option value="">All Types</option>
+      <option value="Full Time">Full Time</option>
+      <option value="Part Time">Part Time</option>
+      <option value="Internship">Internship</option>
+    </select>
+
+    <select id="jobCategory">
+      <option value="">All Categories</option>
+      <option value="IT & Management">IT & Management</option>
+      <option value="Design">Design</option>
+      <option value="Finance">Finance</option>
+      <option value="Engineer">Engineer</option>
+      <option value="Healthcare">Healthcare</option>
+      <option value="Management">Management</option>
+    </select>
+
+    <select id="salaryRange">
+      <option value="">All Salaries</option>
+      <option value="0-30000">Below ₹30,000</option>
+      <option value="30000-60000">₹30,000 - ₹60,000</option>
+      <option value="60000">Above ₹60,000</option>
+    </select>
+
+    <select id="location">
+      <option value="">All Locations</option>
+      <option value="Chennai">Chennai</option>
+      <option value="Mumbai">Mumbai</option>
+      <option value="Bangalore">Bangalore</option>
+    </select>
+
+    <div id="jobList"></div>
+    <div id="jobDescription"></div>
+
+    <script src="JS/jobscript.js"></script>
+</body>
+
+</html>
